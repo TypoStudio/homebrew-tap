@@ -1,6 +1,6 @@
 cask "ai-usage" do
-  version "0.1.11"
-  sha256 "680fbf7d91de8f736fbd941fa5c00b69e3bb0dd3fdac55533b22ba6fa9d4aefd"
+  version "0.1.12"
+  sha256 "55b48da9da2fe81f66fa1e8fa6ec2431a67194bd00cb706675e76e8192e25c64"
 
   url "https://github.com/TypoStudio/ai-usage/releases/download/v#{version}/AIUsage-#{version}.dmg"
   name "AI Usage"
