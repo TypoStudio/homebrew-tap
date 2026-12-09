@@ -1,6 +1,6 @@
 cask "qlziplist" do
-  version "1.0.0"
-  sha256 "275c66d0c5bb4741234d0e20724fea08593a6b712814318009332cff6d401802"
+  version "1.1.0"
+  sha256 "542d27f4af14dd31ee1858c61ed680225a143221309736121ca50648aebc1f51"
 
   url "https://github.com/TypoStudio/qlziplist/releases/download/v#{version}/QLZipList-#{version}.dmg"
   name "QLZipList"
